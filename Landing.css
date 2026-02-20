@@ -1,0 +1,907 @@
+body {
+    background-color: silver;
+     font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+
+ html {
+    scroll-behavior: smooth;
+ }
+
+
+/* =========================
+   HEADER / HERO
+========================= */
+
+.hero {
+    background-image:url(https://img.freepik.com/fotos-premium/resumen-tabla-circuitos-azules-comunicacion-conexion-chip-computadora-ciberespacio_1039005-1657.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+
+
+header {
+    padding: 40px;
+
+}
+
+
+/* CONTENIDO DEL HEADER */
+.hero-content {
+    text-align: left;
+
+    /* animación */
+    transform: translateY(-120%);
+    animation: hero-slide-down 1s ease-out forwards;
+}
+
+
+/* ANIMACIÓN SLIDE */
+@keyframes hero-slide-down {
+    100% {
+        transform: translateY(0);
+    }
+}
+
+
+/* LOGO (MISMO TAMAÑO) */
+.logo {
+    width: 300px;
+
+    transition: transform 0.3s ease;
+
+    /* animación */
+    opacity: 0;
+    transform: scale(0.85);
+    animation: logo-fade-zoom 1.2s ease-out forwards;
+    animation-delay: 0.3s;
+}
+
+
+/* ANIMACIÓN LOGO */
+@keyframes logo-fade-zoom {
+    100% {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+
+H4 {
+    text-align: center;
+    font-size: larger;
+}
+
+/*Navegacion*/
+/* =========================
+   NAVBAR
+========================= */
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+
+  height: 64px;
+  background: rgb(6, 94, 134);
+  color: lightgoldenrodyellow;
+  box-shadow: 0px 5px 10px 0px lightgoldenrodyellow;
+  opacity: 0.95;
+  z-index: 1000;
+}
+
+/* =========================
+   CONTENEDOR INTERNO
+========================= */
+.navbar-container {
+  max-width: 1200px;
+  margin: 0 auto;        /* 🔥 centra el contenido */
+  padding: 0 40px;       /* 🔥 margen interno */
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 64px;
+}
+
+/* =========================
+   MENU
+========================= */
+.menu-items {
+  display: flex;
+  gap: 25px;
+
+  padding: 0;            /* 🔥 elimina empujes */
+  margin: 0;
+}
+
+/* =========================
+   ITEMS
+========================= */
+.menu-items li {
+  list-style: none;
+  margin: 0;
+  font-size: 1.2rem;
+}
+
+/* =========================
+   LINKS
+========================= */
+.menu-items a {
+  text-decoration: none;
+  color: lightgoldenrodyellow;
+  font-weight: 500;
+  transition: color 0.3s ease-in-out;
+}
+
+.menu-items a:hover {
+  color: #117964;
+}
+
+/* =========================
+   ESPACIO PARA NAVBAR FIXED
+========================= */
+body {
+  padding-top: 64px;
+}
+
+/*Fin de Navegacion*/
+
+.md {
+    width:350px;
+    display: block;
+    margin: 0 auto;
+    background-color: rgb(3, 86, 138); 
+    padding: 1cm;
+    transition: transform 0.3s ease;
+}
+
+
+.md:hover {
+   transform: scale(1.15);
+}
+
+/* importancia de conocer a estos pioneros*/
+.split-section {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    align-items: start;
+}
+
+@media (max-width: 900px) {
+    .split-section {
+        grid-template-columns: 1fr;
+    }
+}
+
+.split-section {
+    padding: 5rem;
+    background-color: darkcyan;
+}
+
+.imp {
+    background-color:rgb(6, 94, 134);
+    font-weight: bold;
+    color:lightgoldenrodyellow;
+    margin-bottom: 1cm;
+}
+
+
+.more {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.5s ease, opacity 0.5s ease;
+    opacity: 0;
+}
+
+
+.info:hover .more {
+    max-height: 200px;
+    opacity: 1;
+}
+/* importancia de conocer a estos pioneros (aqui acaba la imp) */
+
+/*cartas de software y computacion*/
+
+#software {
+    text-align: center;
+}
+.cartas {
+    display: flex;
+    gap: 30px;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: flex-start;
+    margin-bottom: 1cm;
+}
+
+.cartas-persona {
+    width: 280px;
+    background: rgb(6, 94, 134);
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease;
+}
+
+
+.cartas-persona:hover {
+    transform: translateY(-5px);
+}
+
+
+.cartas-persona img {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+}
+
+
+.cartas-persona h3 {
+    margin: 15px;
+    font-size: 1.3rem;
+    text-align: center;
+    color:lightgoldenrodyellow;
+}
+
+
+.cartas-persona .resumen {
+    margin: 0 15px;
+    font-weight: 600;
+    color:lightgoldenrodyellow;
+}
+
+
+.cartas-persona .extra {
+    max-height: 0;
+    overflow: hidden;
+    padding: 0 15px;
+    transition: max-height 0.6s ease;
+}
+
+.cartas-persona:hover .extra {
+    max-height: 300px;
+}
+
+
+.cartas-persona .extra p {
+    margin: 15px 0;
+    color:lightgoldenrodyellow;
+    line-height: 1.5;
+}
+
+.cartas-persona:hover {
+    outline: 3px solid lightgoldenrodyellow;
+}
+/*fin de cartas*/
+
+/*Inicio de jojo*/
+/* =========================
+   CONTENEDOR PRINCIPAL
+========================= */
+.split-section {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    max-width: 1400px;
+    margin: 80px auto;
+    padding: 0 40px;
+    align-items: start;
+}
+
+/* =========================
+   SECCIONES
+========================= */
+#empresas,
+#internet {
+    margin: 0;
+    padding: 0;
+}
+
+
+#empresas h2,
+#internet h2 {
+    text-align: center;
+    font-size: 2rem;
+    margin-bottom: 40px;
+}
+
+/* =========================
+   INTRO INTERNET
+========================= */
+.section-intro {
+    text-align: center;
+    max-width: 800px;
+    margin: 0 auto 40px;
+    color: #444;
+    line-height: 1.6;
+}
+
+/* =========================
+   CARD BASE
+========================= */
+.jojo {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+
+    width: 100%;
+    min-height: 520px;
+
+    background: rgb(6, 94, 134);
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    margin-bottom: 35px;
+}
+
+
+.jojo:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 18px 35px rgba(0,0,0,0.3);
+}
+
+.jojo img {
+    width: 100%;
+    height: 180px;
+    object-fit: contain;
+    background: #fff;
+    padding: 15px;
+}
+
+/* =========================
+   TEXTO
+========================= */
+.jojo h3 {
+    margin: 15px;
+    text-align: center;
+    font-size: 1.35rem;
+    color: lightgoldenrodyellow;
+}
+
+.jojo p {
+    margin: 0 15px 15px;
+    font-size: 0.95rem;
+    line-height: 1.5;
+    color: lightgoldenrodyellow;
+}
+
+/* =========================
+   RESPONSIVE (CELULAR)
+========================= */
+@media (max-width: 900px) {
+    .split-section {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Inicio de inventores*/
+
+
+/* ===== CONTENEDOR DE CARTAS ===== */
+.fli-cont {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin-bottom: 1cm;
+}
+
+/* ===== CARTA ===== */
+.rift {
+    width: 250px;
+    height: 350px;
+    perspective: 1000px;
+}
+
+/* ===== INTERIOR (Giro) ===== */
+.rift-inner {
+    width: 100%;
+    height: 100%;
+    position: relative;
+    transition: transform 0.6s ease;
+    transform-style: preserve-3d;
+}
+
+/* Giro solo de la seleccionada */
+.rift:hover .rift-inner {
+    transform: rotateY(180deg);
+}
+
+/* ===== CARAS ===== */
+.rift-front,
+.rift-back {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    backface-visibility: hidden;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+/* ===== FRENTE ===== */
+.rift-front {
+    display: flex;
+    flex-direction: column;
+    background: #ffffff;
+}
+
+/* Imagen ocupa casi todo */
+.rift-front img {
+    width: 100%;
+    height: 85%;
+    object-fit: cover;
+}
+
+/* Título visible y centrado */
+.rift-front h3 {
+    height: 15%;
+    margin: 0;
+    padding: 10px;
+    font-size: 1.1rem;
+    text-align: center;
+    background: rgb(3, 86, 138);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* ===== PARTE TRASERA ===== */
+.rift-back {
+    background: #065e86;
+    color: lightgoldenrodyellow;
+    transform: rotateY(180deg);
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    line-height: 1.5;
+}
+ .rift p {
+    text-align: left;
+    font-weight: bolder;
+    font-style: oblique;
+    font-size: larger;
+ }
+
+ #inventores {
+    margin-bottom: 1cm;
+    text-align: center ;
+ }
+
+
+
+
+/* contacto*/
+.contacto {
+  max-width: 720px;
+  margin: 120px auto;
+  padding: 0 20px;
+  text-align: center;
+}
+
+.contacto h2 {
+  font-size: 2.4rem;
+  letter-spacing: 2px;
+  margin-bottom: 20px;
+  color: rgb(6, 94, 134);
+}
+
+.contacto-texto {
+  font-size: 1.1rem;
+  color: lightgoldenrodyellow;
+  margin-bottom: 50px;
+  line-height: 1.6;
+}
+
+.contacto-form {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+.contacto-form input,
+.contacto-form textarea {
+  width: 100%;
+  padding: 16px;
+  font-size: 1rem;
+  border: 1px solid rgb(3, 86, 138);
+  border-radius: 8px;
+  outline: none;
+  font-family: inherit;
+}
+
+.contacto-form input:focus,
+.contacto-form textarea:focus {
+  border-color:rgb(3, 86, 138);
+}
+
+.contacto-form button {
+  padding: 16px;
+  background-color:black;
+  color:rgb(6, 94, 134);
+  border: none;
+  font-size: 0.95rem;
+  letter-spacing: 2px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.contacto-form button:hover {
+  background-color:lightgoldenrodyellow;
+  transform: translateY(-1px);
+}
+
+.contacto p {
+    color:black;
+}
+/* fin de contacto*/
+
+ 
+/*boton de mas info*/
+.btn-info {
+    display: inline-block;
+    padding: 12px 24px;
+    background-color:black;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: 600;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+    margin-bottom: 20px;
+}
+
+.btn-info:hover {
+    background-color: rgb(6,94,134);
+    transform: scale(1.05);
+}
+/* fin de mas info*/ 
+
+
+/*footer*/ 
+footer {
+    background: rgb(3, 86, 138);
+    padding:10px;
+    text-align: center;
+    font-weight: bold;
+    color: black;
+}
+
+/* ========== RESPONSIVE DESIGN ========== */
+
+/* TABLET (768px - 900px) */
+@media (max-width: 900px) {
+    .split-section {
+        grid-template-columns: 1fr;
+        padding: 3rem;
+        gap: 40px;
+    }
+    
+    .navbar-container {
+        padding: 0 20px;
+    }
+    
+    header {
+        padding: 30px;
+    }
+    
+    .logo {
+        width: 220px;
+    }
+    
+    .md {
+        width: 300px;
+    }
+    
+    .cartas-persona {
+        width: 45%;
+        min-width: 240px;
+    }
+    
+    .rift {
+        width: 45%;
+        min-width: 220px;
+    }
+    
+    .jojo {
+        min-height: auto;
+    }
+}
+
+/* MÓVIL (hasta 768px) */
+@media (max-width: 768px) {
+    /* Navbar */
+    .navbar {
+        height: auto;
+        padding: 10px 0;
+    }
+    
+    .navbar-container {
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        padding: 0 10px;
+        height: auto;
+        gap: 10px;
+    }
+    
+    .menu-items {
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+    
+    .menu-items li {
+        font-size: 0.95rem;
+    }
+    
+    body {
+        padding-top: 80px;
+    }
+    
+    /* Header */
+    header {
+        padding: 20px;
+        text-align: center;
+    }
+    
+    .hero-content {
+        text-align: center;
+    }
+    
+    .logo {
+        width: 180px;
+    }
+    
+    H4 {
+        font-size: 1rem;
+    }
+    
+    /* MD */
+    .md {
+        width: 100%;
+        max-width: 300px;
+        padding: 0.5cm;
+    }
+    
+    .md:hover {
+        transform: scale(1.08);
+    }
+    
+    /* Split section */
+    .split-section {
+        grid-template-columns: 1fr;
+        padding: 2rem 1rem;
+        gap: 30px;
+    }
+    
+    .imp {
+        padding: 15px;
+        margin-bottom: 0.5cm;
+    }
+    
+    /* Cartas */
+    .cartas {
+        gap: 20px;
+    }
+    
+    .cartas-persona {
+        width: 90%;
+        max-width: 320px;
+    }
+    
+    /* Empresas/Internet headers */
+    #empresas h2,
+    #internet h2 {
+        font-size: 1.6rem;
+    }
+    
+    .section-intro {
+        font-size: 0.95rem;
+        padding: 0 15px;
+    }
+    
+    /* Jojo cards */
+    .jojo {
+        min-height: auto;
+    }
+    
+    .jojo h3 {
+        font-size: 1.2rem;
+    }
+    
+    .jojo p {
+        font-size: 0.9rem;
+    }
+    
+    /* Inventores */
+    #inventores h2 {
+        font-size: 1.6rem;
+    }
+    
+    .rift {
+        width: 90%;
+        max-width: 280px;
+        height: 320px;
+    }
+    
+    /* Contacto */
+    .contacto {
+        margin: 60px auto;
+        padding: 0 15px;
+    }
+    
+    .contacto h2 {
+        font-size: 1.8rem;
+    }
+    
+    .contacto-texto {
+        font-size: 1rem;
+    }
+    
+    .contacto-form input,
+    .contacto-form textarea {
+        padding: 12px;
+        font-size: 0.95rem;
+    }
+    
+    .contacto-form button {
+        padding: 12px;
+        font-size: 0.9rem;
+    }
+    
+    /* Botón info */
+    .btn-info {
+        padding: 10px 20px;
+        font-size: 0.9rem;
+    }
+    
+    /* Footer */
+    footer {
+        font-size: 0.9rem;
+    }
+}
+
+/* MÓVIL PEQUEÑO (hasta 600px) */
+@media (max-width: 600px) {
+    .navbar-container {
+        padding: 5px;
+    }
+    
+    .menu-items {
+        gap: 8px;
+    }
+    
+    .menu-items li {
+        font-size: 0.85rem;
+    }
+    
+    body {
+        padding-top: 90px;
+    }
+    
+    header {
+        padding: 15px;
+    }
+    
+    .logo {
+        width: 150px;
+    }
+    
+    H4 {
+        font-size: 0.9rem;
+    }
+    
+    .md {
+        max-width: 250px;
+        padding: 0.3cm;
+    }
+    
+    .split-section {
+        padding: 1.5rem 0.5rem;
+    }
+    
+    .imp {
+        padding: 10px;
+    }
+    
+    .cartas-persona {
+        width: 100%;
+        max-width: 280px;
+    }
+    
+    #empresas h2,
+    #internet h2 {
+        font-size: 1.4rem;
+    }
+    
+    .jojo h3 {
+        font-size: 1.1rem;
+    }
+    
+    .jojo p {
+        font-size: 0.85rem;
+    }
+    
+    .rift {
+        width: 100%;
+        max-width: 260px;
+        height: 300px;
+    }
+    
+    .rift-front h3 {
+        font-size: 1rem;
+    }
+    
+    .rift p {
+        font-size: 0.95rem;
+    }
+    
+    .contacto {
+        margin: 40px auto;
+    }
+    
+    .contacto h2 {
+        font-size: 1.5rem;
+    }
+    
+    .contacto-texto {
+        font-size: 0.95rem;
+    }
+    
+    .btn-info {
+        padding: 8px 16px;
+        font-size: 0.85rem;
+    }
+}
+
+/* LANDSCAPE móvil */
+@media (max-height: 500px) and (orientation: landscape) {
+    body {
+        padding-top: 100px;
+    }
+    
+    header {
+        padding: 10px;
+    }
+    
+    .logo {
+        width: 120px;
+    }
+    
+    .split-section {
+        padding: 1rem;
+    }
+    
+    .contacto {
+        margin: 30px auto;
+    }
+}
+
+/* EXTRA: Para pantallas muy anchas */
+@media (min-width: 1400px) {
+    .navbar-container {
+        max-width: 1400px;
+    }
+    
+    .split-section {
+        max-width: 1400px;
+        margin: 0 auto;
+        padding: 6rem;
+    }
+    
+    .logo {
+        width: 350px;
+    }
+    
+    .md {
+        width: 400px;
+    }
+}
